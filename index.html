@@ -85,7 +85,7 @@ TBCC technology is at the forefront of propulsion technologies, combining two di
     <div id="Introduction_InText">
         <p class="ex1">
          
-Turbine-based combined cycle (TBCC) propulsion integrates a gas turbine and ramjet or scramjet (variant of an air breathing jet engine that does not include a rotary compressor; rather, it uses the engine's forward motion and shock wave effect to compress the incoming air, SKYbrary Aviation Safety, 2020) propulsion cycle into a singular system. The aim is a single system that can provide a “wide speed range, high performance, and reusability” (Guo et al., 2023). TBCC is identified as a “state-of-the-art of propulsion system performance” (Thomas and Walker, 2009), that should be highly valued in development programs due to offering improved specific impulse over rocket-based systems in sub-sonic take-off and return, offering more safety, capability for aircraft-like operations, in addition quick turn arounds, extended lifetime of >1000 flight missions, and two-stage-to-orbit vehicles.(Thomas and Walker, 2009).  Guo et al. (2023) adds that hypersonic and combined-cycle technologies carry national defence and economic value. Of the 6 enabling technologies identified within the NAI study (Thomas and Walker, 2009), the most critical is mode transition from low speed to the high-speed propulsion systems. This essay aims to explain mode transition, examine the central problem, the ‘thrust trap’, and evaluate the solutions proposed. 
+Turbine-based combined cycle (TBCC) propulsion integrates a gas turbine and ramjet or scramjet (variant of an air breathing jet engine with no moving parts, using the engine's forward motion to compress the incoming air, SKYbrary Aviation Safety, 2020) propulsion cycle into a singular system that can provide a “wide speed range, high performance, and reusability” (Guo et al., 2023). TBCC is identified as a “state-of-the-art of propulsion system” (Thomas and Walker, 2009), that should be highly valued in development programs due to offering improved specific impulse over rocket-based systems in sub-sonic take-off and return, offering more safety, capability for aircraft-like operations, quick turn arounds, extended lifetime of >1000 flight missions, and possibility of two-stage-to-orbit vehicles.(Thomas and Walker, 2009). Guo et al. (2023) adds that hypersonic and combined-cycle technologies carry national defence and economic value. Of the 6 enabling technologies identified within the NAI study (Thomas and Walker, 2009), the most critical is mode transition from low speed to the high-speed propulsion systems. This essay aims to explain mode transition, examine the ‘thrust trap’ problem, and evaluate the solutions proposed.
 
         </p>
    
@@ -97,8 +97,7 @@ Turbine-based combined cycle (TBCC) propulsion integrates a gas turbine and ramj
         <p>
 
 What Mode Transition Is, and How It Works:
-Mode transition is the handover process from the turbine to the ramjet. The handover involves switching the inlet and nozzle flow paths, controlling expansion/compression profiles and fuel flow to the alternate propulsion system (Guo et al., 2023).
-Guo et al. (2023) model this with a transition marker, dT, that moves from 0 to 1 (turbine and ramjet mode respectively). In their simulated engine, dT stays at 0 until Mach 2.5, and at Mach 2.63, dT = 1. The gas turbine is limited to Mach 2.5, so the additional thrust to reach Mach 2.63 is from the ramjet system. During this time, the centre cone rapidly contracts at its maximum rate to meet the ramjet’s needs, raising the flow capture coefficient to almost 100% (Guo et al., 2023), acting as the changing geometry for the handover process. 
+Mode transition is the handover process from each propulsion system. This involves switching the inlet and nozzle flow paths, controlling expansion/compression profiles and re-directing fuel flow to the alternate propulsion system (Guo et al., 2023). Guo et al. (2023) model this handover process with a transition marker, dT, that moves from 0 to 1 (turbine and ramjet mode respectively). In their simulated engine, dT stays at 0 until Mach 2.5, and at Mach 2.63, dT = 1. The gas turbine is limited to Mach 2.5, so the additional thrust to reach Mach 2.63 creates a 'thrust gap', a region where neither system works effectively.
         </p>
             <!-- Figure 1 (Guo et al. 2023) image display -->
         <figure>
@@ -108,23 +107,19 @@ Guo et al. (2023) model this with a transition marker, dT, that moves from 0 to 
             
             
 <p>
-He, Zhang and Sun (2023) reference the opening of movable splitters by the entrances of the turbojet and ramjet channels, rather than a variable geometry inlet cone, using variable values of 1 and 0 (fully open and fully closed), over defined Mach ranges, so that airflow is progressively swapped. Their model reaches the same conclusion as Guo et al.’s; that there is a ‘thrust trap’.
-NASA’s work reflects the practical working difficulty. Their scaled model revealed issues with unstart constraints [violet breakdown of supersonic airflow inside an engine duct / intake], distortion / bleed constraints, turbine transients [short periods of undue stress leading to accelerated mechanical failure] all occurring during mode transition (Thomas and Walker, 2009).
+He, Zhang and Sun (2023) reference the opening of splitters by the entrances of the turbojet and ramjet channels, rather than a variable geometry inlet cone, using variable values of 1 and 0 (fully open and fully closed), over defined Mach ranges, so that airflow is progressively swapped. Their model reaches the same conclusion as Guo et al.’s; that there is a ‘thrust trap’. NASA’s work reflects the practical working difficulty. Their scaled model revealed issues with unstart constraints [breakdown of supersonic airflow inside an engine duct / intake], distortion / bleed constraints, turbine transients [short periods of undue stress causing accelerated mechanical failure] all occurring during mode transition (Thomas and Walker, 2009).
 </p>
 <p>
 The Problem: The Thrust Trap
-The transition point between the propulsion cycles sits at the upper operational limit of the turbine jet, and at the lower operational limit of the ramjet. Therefore, thrust and drag become unbalanced, so the aircraft continues decelerating and cannot provide the necessary start conditions for the ramjet. This is the thrust trap (He, Zhang and Sun, 2023).
-This is quantified by Guo et al. (2023). In their simulation, minimum thrust values fell to 23% of the pre-transition value. Additionally, specific impulse [ratio of change in momentum to the mass of fuel used] fell drastically during transition from ≈ 1500 to 675. This is attributed to four combined areas:
-1.	A ‘climb-dive’ strategy.
-2.	Turbine engine shutdown.
-3.	Low thrust per unit flow rate of the ramjet engine.
-4.	Thrust loss of the sub-critical ramjet engine. 
+The transition point between the propulsion cycles sits at the operational limit of the turbine jet, and at the operational minimum of the ramjet. Therefore, thrust and drag become unbalanced, the aircraft continues decelerating and cannot provide the necessary start conditions for the ramjet. This is the thrust trap (He, Zhang and Sun, 2023). This is quantified by Guo et al. (2023). In their simulation, minimum thrust values fell to 23% of the pre-transition value. Additionally, specific impulse [ratio of change in momentum to the mass of fuel used] fell drastically during transition from ≈ 1500 to 675. This is attributed to three areas: 
+1. Turbine engine shutdown. 
+2. Low thrust per unit flow rate of the ramjet engine. 
+3. Thrust loss of the sub-critical ramjet engine.
 </p>
 <p>
 Solutions under Investigation:
 Using a small rocket to propel through thrust gap region
-Guo et al. (2020) introduced a rocket as an auxiliary power source during the established transition period. Through trajectory optimisation of the Gauss pseudospectral (mathematic approximation method of a trajectory, saving significant computing power.) they concluded a rocket booster is “not only a practical solution”, but also “an economical scheme when the TBCC meets the requirements of thrust”, as seen in the efficiency (ηveh) increase of the overall vehicle, seen in Figure 2 (a).
-
+Guo et al. (2020) introduced a rocket as an auxiliary power source during the established transition period. Through trajectory optimisation of the Gauss pseudospectral (mathematic approximation method of a trajectory) they concluded a rocket booster is “not only a practical solution”, but also “an economical scheme when the TBCC meets the requirements of thrust”, as seen in the efficiency (ηveh) increase of the overall vehicle, seen in Figure 2 (a).
 </p>
  <!-- Figure 2 (Guo et al. 2020) image display -->
 <figure>
@@ -132,11 +127,7 @@ Guo et al. (2020) introduced a rocket as an auxiliary power source during the es
         <figcaption>Figure 2 (a) Vehicle efficiency profiles; (b) Engine efficiency profiles; (c) Total efficiency profiles. (Guo et al., 2020)</figcaption>
 </figure>
 <p>
-
-
-(2) Increase capabilities of the turbine engine
-NASA modified a Williams WJ38 turbine engine to extend its maximum operating speed from Mach 0.9 to Mach 3.1 and completed sea-level static testing across dynamic pressures of 570 to 1500 psf (Thomas and Walker., 2009). The engine was intended for integrated testing in NASA Glenn’s supersonic wind tunnel (Foster et al., 2012). Zhang et al., (2017) simulated a Mach 4 over-under TBCC engine, comparing net thrust and fuel consumption, selected Mach 3 for mode transition. This aligns with the modified turbine’s capability, showing promise, though both findings are not from flight-representative testing.
-
+(2) Increase capabilities of the turbine engine NASA modified a Williams WJ38 turbine engine to extend its maximum operating speed from Mach 0.9 to Mach 3.1 and completed sea-level static testing across dynamic pressures of 570 to 1500 psf (Thomas and Walker., 2009). The engine was intended for integrated testing in NASA Glenn’s supersonic wind tunnel (Foster et al., 2012). Zhang et al., (2017) simulated a Mach 4 over-under TBCC engine, comparing net thrust and fuel consumption, selected Mach 3 for mode transition. This aligns with the modified turbine’s capability, showing promise, though both findings are not from flight-representative testing.
 </p>
  <!-- Figure 3 (Guo et al. 2023) image display -->
 <figure>
@@ -144,8 +135,7 @@ NASA modified a Williams WJ38 turbine engine to extend its maximum operating spe
         <figcaption>  Figure 3, Mach number and height characteristics during mode transition.  (Guo et al., 2023)</figcaption>
 </figure>
 <p>
-(3) Climb-dive strategy 
-Guo et al., (2023) used the Gauss pseudospectral method to optimise the trajectory and engine control laws with the objective of minimal fuel consumption. The optimal solution placed the period of mode transition on a climb-dive trajectory (Figure 3). The vehicle climbs at a continuous Mach 2.5, and then dives under ramjet power, using gravity to assist acceleration to Mach 2.63. The authors report improved local economy, but no quantitative result is given. Overall, the strategy does not truly mitigate the thrust trap problem, as minimum thrust still falls to 23% of the pre-transition value. When the assumed turbine limit is increased to Mach 2.7 and 2.9, the model no longer performs a climb-dive and instead follow a smooth climb (Figure 4), and the thrust trap is significantly weakened (Figure 5). This suggests a climb-dive is most appropriate for turbines with a low maximum operating speed, but results are purely simulation based and require experimental validation. 
+(3) Climb-dive strategy Guo et al., (2023) used the Gauss pseudospectral method to optimise the trajectory and engine control laws with the objective of minimal fuel consumption. The optimal solution placed the period of mode transition on a climb-dive trajectory (Figure 3). The vehicle climbs at a continuous Mach 2.5, and then dives under ramjet power, using gravity to assist acceleration to Mach 2.63. The authors report improved local economy, but no quantitative result is given. Overall, the strategy does not truly mitigate the thrust trap problem, as minimum thrust still falls to 23% of the pre-transition value. When the assumed turbine limit is increased to Mach 2.7 and 2.9, the model no longer performs a climb-dive and instead follow a smooth climb (Figure 4), and the thrust trap is significantly weakened (Figure 5). This suggests a climb-dive is most appropriate for turbines with a low maximum operating speed, but results are purely simulation based and require experimental validation.
 </p>
 <figure>
     <img src="figure4.jpg" alt = "Figure 3 (Guo et al.,2023)" width="900">
@@ -157,9 +147,7 @@ Guo et al., (2023) used the Gauss pseudospectral method to optimise the trajecto
 </figure>
 
 <p>
-Limitations and Conclusion:
-This article set out to gain a better understanding of TBCC technology, and the pathways to resolving the thrust trap, in a format suitable for foundation year students. Of the solutions reviewed, the current most successful is the use of a rocket auxiliary power source during the transition period, being the only approach supported by quantifiable data from Guo et al., (2020). Climb-dive trajectories and improving the capabilities of the turbine engine relied on simulations and ground testing respectively, with the latter showing promise. Future research should therefore prioritise flight testing of improved turbine engines to help close the thrust gap. 
-
+Limitations and Conclusion: This article set out to gain a better understanding of TBCC technology, and the pathways to resolving the thrust trap, in a format suitable for foundation year students. Of the solutions reviewed, the current most successful is the use of a rocket auxiliary power source during the transition period, being the only approach supported by quantifiable data from Guo et al., (2020). Climb-dive trajectories and improving the capabilities of the turbine engine relied on simulations and ground testing respectively, with the latter showing promise. Future research should therefore prioritise flight testing of improved turbine engines to help close the thrust gap.
 </p>
 
 
@@ -201,8 +189,8 @@ SKYbrary Aviation Safety. (2020). Scramjet. [online] Available at: https://skybr
 </button>
 <script>
     async function getLastUpdatedTime() {
-        const username = 'nr0025';
-        const repo = 'FY0025';
+        const username = 'FEPSFY6974763';
+        const repo = 'FY6974763';
        
         const url = `https://api.github.com/repos/${username}/${repo}/commits`;
         try {
