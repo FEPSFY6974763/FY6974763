@@ -49,6 +49,32 @@ figcaption {
     text-align: center;
     font-size: 12px;
 }
+
+<!-- figure 4 and 5 styling -->
+
+.figure-row {
+    display: flex;
+    justify-content: center;   
+    align-items: flex-start;   
+    gap: 20px;                 
+    margin: 20px 0;
+}
+
+.figure-row figure {
+    flex: 1;                   
+    margin: 0;               
+    max-width: 450px;          
+}
+
+.figure-row figure img {
+    width: 100%;              
+    height: auto;
+}
+
+.figure-row figcaption {
+    text-align: center;
+    font-size: 12px;
+}
 </style>
 
 
@@ -195,11 +221,12 @@ NASA modified a Williams WJ38 turbine engine to extend its maximum operating spe
  
 </div>
 <figure id="figure4">
-    <img src="figure4.jpg" alt = "Figure 3 (Guo et al.,2023)" width="900">
+    <img src="figure4.jpg" alt = "Figure 3 (Guo et al.,2023)" width="450">
     <figcaption style="font-size: 12px;">Figure 4, Trajectory characteristics at different maximum operating speeds of turbine engines. (Guo et al., 2023)</figcaption>
 </figure>
+        
 <figure id="figure5">
-    <img src="figure5.jpg" alt = "Figure 5 (Guo et al., 2023)" width="900">
+    <img src="figure5.jpg" alt = "Figure 5 (Guo et al., 2023)" width="450">
     <figcaption style="font-size: 12px;">Figure 5. Thrust characteristics in different turbine maximum operating speeds. (Guo et al., 2023)</figcaption>
 </figure>
 
