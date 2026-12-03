@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Personal Conference Projcet</title>
+    <title>Personal Conference Project</title>
 
     <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
@@ -19,12 +19,22 @@
     overflow-wrap: anywhere;
     word-break: break-word;
 }
+
+ body { margin: 300px; }
+
+.figure-section {
+display: flow-root;      /* container grows to include its floated figure */
+margin-bottom: 40px;     /* the clear gap between sections */
+padding-bottom: 20px;
+border-bottom: 1px solid #ccc;   /* optional divider line */
+}
+    
 </style>
 
 
-<style>
-  body { margin: 300px; }
-</style>
+
+ 
+
     
 </head>
 
@@ -124,29 +134,45 @@ This is attributed to three areas:
 <br>
 3. Thrust loss of the sub-critical ramjet engine.
 </p>
- <!-- Figure 2 (Guo et al. 2020) image display -->
-<figure style="float: left; margin: 0 20px 10px 0; width: 650px;" id="figure2">
-        <img src="figure2.jpg" alt = "Figure 2 (Guo et al. 2020)" width="100%;"> 
-        <figcaption style="font-size: 12px;">Figure 2 (a) Vehicle efficiency profiles; (b) Engine efficiency profiles; (c) Total efficiency profiles. (Guo et al., 2020)</figcaption>
-</figure>        
-<p>
-<h2>Solutions under Investigation:</h2>
-    <br>
-<h4>(1) Using a Small Rocket to propel through the 'Thrust Gap' Region</h4>
-<a href="#Guoetal2020">Guo et al. (2020)</a> introduced a rocket as an auxiliary power source during the established transition period. Through trajectory optimisation of the Gauss pseudospectral (mathematic approximation method of a trajectory) they concluded a rocket booster is “not only a practical solution”, but also “an economical scheme when the TBCC meets the requirements of thrust”, as seen in the efficiency (ηveh) increase of the overall vehicle, seen in Figure 2 (a).
-<br>
-<h4>(2) Increase capabilities of the Turbine Engine</h4>
+
+        
+<div class="figure-section">
+ 
+    <!-- Figure 2 (Guo et al. 2020) image display -->
+    <figure class="figure-left" id="figure2" style="width: 650px;">
+        <img src="figure2.jpg" alt="Figure 2 (Guo et al. 2020)">
+        <figcaption>Figure 2 (a) Vehicle efficiency profiles; (b) Engine efficiency profiles; (c) Total efficiency profiles. (Guo et al., 2020)</figcaption>
+    </figure>
+ 
+    <h2>Solutions under Investigation:</h2>
+ 
+    <h4>(1) Using a Small Rocket to propel through the 'Thrust Gap' Region</h4>
+    <p>
+<a href="#Guoetal2020">Guo et al. (2020)</a> introduced a rocket as an auxiliary power source during the established transition period. Through trajectory optimisation of the Gauss pseudospectral (mathematic approximation method of a trajectory) they concluded a rocket booster is “not only a practical solution”, but also “an economical scheme when the TBCC meets the requirements of thrust”, as seen in the efficiency (ηveh) increase of the overall vehicle, seen in <a href="#figure2">Figure 2 (a)</a>.
+    </p>
+ 
+    <h4>(2) Increase capabilities of the Turbine Engine</h4>
+    <p>
 NASA modified a Williams WJ38 turbine engine to extend its maximum operating speed from Mach 0.9 to Mach 3.1 and completed sea-level static testing across dynamic pressures of 570 to 1500 psf <a href="#Thomasetal2009">(Thomas and Walker, 2009)</a>. The engine was intended for integrated testing in NASA Glenn’s supersonic wind tunnel <a href="#Fostersetal2012">(Foster et al., 2012)</a>. <a href="#Zhangetal2017">Zhang et al., (2017)</a> simulated a Mach 4 over-under TBCC engine, comparing net thrust and fuel consumption, selected Mach 3 for mode transition. This aligns with the modified turbine’s capability, showing promise, though both findings are not from flight-representative testing.
-</p>
- <!-- Figure 3 (Guo et al. 2023) image display -->
-<figure style="float: left; margin 0 20px 10px 0;" id="figure3">
-        <img src="figure3.jpg" alt = "Figure 3 (Guo et al. 2023)" width="600" > 
-        <figcaption style="font-size: 12px;">  Figure 3, Mach number and height characteristics during mode transition.  (Guo et al., 2023)</figcaption>
-</figure>
-<p>
-<h4>(3) Climb-dive Stratergy</h4>
-<a href="#Guoetal2023")>Guo et al., 2023</a> used the Gauss pseudospectral method to optimise the trajectory and engine control laws with the objective of minimal fuel consumption. The optimal solution placed the period of mode transition on a climb-dive trajectory <a href="#figure3">(Figure 3)</a>. The vehicle climbs at a continuous Mach 2.5, and then dives under ramjet power, using gravity to assist acceleration to Mach 2.63. The authors report improved local economy, but no quantitative result is given. Overall, the strategy does not truly mitigate the thrust trap problem, as minimum thrust still falls to 23% of the pre-transition value. When the assumed turbine limit is increased to Mach 2.7 and 2.9, the model no longer performs a climb-dive and instead follow a smooth climb <a href="#figure4">(Figure 4)</a>, and the thrust trap is significantly weakened <a href="#figure5">(Figure 5)</a>. This suggests a climb-dive is most appropriate for turbines with a low maximum operating speed, but results are purely simulation based and require experimental validation.
-</p>
+    </p>
+ 
+</div>
+ 
+<!-- ============ Container 2: Figure 3 + solution (3) ============ -->
+<div class="figure-section">
+ 
+    <!-- Figure 3 (Guo et al. 2023) image display -->
+    <figure class="figure-left" id="figure3" style="width: 600px;">
+        <img src="figure3.jpg" alt="Figure 3 (Guo et al. 2023)">
+        <figcaption>Figure 3, Mach number and height characteristics during mode transition.  (Guo et al., 2023)</figcaption>
+    </figure>
+ 
+    <h4>(3) Climb-dive Stratergy</h4>
+    <p>
+<a href="#Guoetal2023">Guo et al., 2023</a> used the Gauss pseudospectral method to optimise the trajectory and engine control laws with the objective of minimal fuel consumption. The optimal solution placed the period of mode transition on a climb-dive trajectory <a href="#figure3">(Figure 3)</a>. The vehicle climbs at a continuous Mach 2.5, and then dives under ramjet power, using gravity to assist acceleration to Mach 2.63. The authors report improved local economy, but no quantitative result is given. Overall, the strategy does not truly mitigate the thrust trap problem, as minimum thrust still falls to 23% of the pre-transition value. When the assumed turbine limit is increased to Mach 2.7 and 2.9, the model no longer performs a climb-dive and instead follow a smooth climb <a href="#figure4">(Figure 4)</a>, and the thrust trap is significantly weakened <a href="#figure5">(Figure 5)</a>. This suggests a climb-dive is most appropriate for turbines with a low maximum operating speed, but results are purely simulation based and require experimental validation.
+    </p>
+ 
+</div>
 <figure id="figure4">
     <img src="figure4.jpg" alt = "Figure 3 (Guo et al.,2023)" width="900">
     <figcaption style="font-size: 12px;">Figure 4, Trajectory characteristics at different maximum operating speeds of turbine engines. (Guo et al., 2023)</figcaption>
