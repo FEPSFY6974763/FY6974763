@@ -100,7 +100,7 @@ What Mode Transition Is, and How It Works:
 Mode transition is the handover process from each propulsion system. This involves switching the inlet and nozzle flow paths, controlling expansion/compression profiles and re-directing fuel flow to the alternate propulsion system <a href="#Guoetal2023")>(Guo et al., 2023)</a>. They model this handover process with a transition marker, dT, that moves from 0 to 1 (turbine and ramjet mode respectively). In their simulated engine, dT stays at 0 until Mach 2.5, and at Mach 2.63, dT = 1. The gas turbine is limited to Mach 2.5, so the additional thrust to reach Mach 2.63 creates a 'thrust gap', a region where neither system works effectively.
         </p>
             <!-- Figure 1 (Guo et al. 2023) image display -->
-        <figure>
+        <figure id="figure1">
         <img src="figure1.jpg" alt = "Figure 1 (Guo et al. 2023)" width="1200"> 
         <figcaption>Figure 1. (a) Flight trajectory and mode transition marker dT ; (b) Rate of change of the mode transition markers dT and flight time variation with Mach number. (Guo et al., 2023)</figcaption>
         </figure>     
@@ -122,7 +122,7 @@ Using a small rocket to propel through thrust gap region
 <a href="#Guoetal2020">Guo et al. (2020)</a> introduced a rocket as an auxiliary power source during the established transition period. Through trajectory optimisation of the Gauss pseudospectral (mathematic approximation method of a trajectory) they concluded a rocket booster is “not only a practical solution”, but also “an economical scheme when the TBCC meets the requirements of thrust”, as seen in the efficiency (ηveh) increase of the overall vehicle, seen in Figure 2 (a).
 </p>
  <!-- Figure 2 (Guo et al. 2020) image display -->
-<figure>
+<figure id="figure2">
         <img src="figure2.jpg" alt = "Figure 2 (Guo et al. 2020)" width="900"> 
         <figcaption>Figure 2 (a) Vehicle efficiency profiles; (b) Engine efficiency profiles; (c) Total efficiency profiles. (Guo et al., 2020)</figcaption>
 </figure>
@@ -130,18 +130,18 @@ Using a small rocket to propel through thrust gap region
 (2) Increase capabilities of the turbine engine NASA modified a Williams WJ38 turbine engine to extend its maximum operating speed from Mach 0.9 to Mach 3.1 and completed sea-level static testing across dynamic pressures of 570 to 1500 psf <a href="#Thomasetal2009">(Thomas and Walker, 2009)</a>. The engine was intended for integrated testing in NASA Glenn’s supersonic wind tunnel (Foster et al., 2012). <a href="#Zhangetal2017">Zhang et al., (2017)</a> simulated a Mach 4 over-under TBCC engine, comparing net thrust and fuel consumption, selected Mach 3 for mode transition. This aligns with the modified turbine’s capability, showing promise, though both findings are not from flight-representative testing.
 </p>
  <!-- Figure 3 (Guo et al. 2023) image display -->
-<figure>
+<figure id="figure3">
         <img src="figure3.jpg" alt = "Figure 3 (Guo et al. 2023)" width="900" > 
         <figcaption>  Figure 3, Mach number and height characteristics during mode transition.  (Guo et al., 2023)</figcaption>
 </figure>
 <p>
 (3) Climb-dive strategy <a href="#Guoetal2023")>Guo et al., 2023</a> used the Gauss pseudospectral method to optimise the trajectory and engine control laws with the objective of minimal fuel consumption. The optimal solution placed the period of mode transition on a climb-dive trajectory (Figure 3). The vehicle climbs at a continuous Mach 2.5, and then dives under ramjet power, using gravity to assist acceleration to Mach 2.63. The authors report improved local economy, but no quantitative result is given. Overall, the strategy does not truly mitigate the thrust trap problem, as minimum thrust still falls to 23% of the pre-transition value. When the assumed turbine limit is increased to Mach 2.7 and 2.9, the model no longer performs a climb-dive and instead follow a smooth climb (Figure 4), and the thrust trap is significantly weakened (Figure 5). This suggests a climb-dive is most appropriate for turbines with a low maximum operating speed, but results are purely simulation based and require experimental validation.
 </p>
-<figure>
+<figure id="figure4">
     <img src="figure4.jpg" alt = "Figure 3 (Guo et al.,2023)" width="900">
     <figcaption>Figure 4, Trajectory characteristics at different maximum operating speeds of turbine engines. (Guo et al., 2023)</figcaption>
 </figure>
-<figure>
+<figure id="figure5">
     <img src="figure5.jpg" alt = "Figure 5 (Guo et al., 2023)" width="900">
     <figcaption>Figure 5. Thrust characteristics in different turbine maximum operating speeds. (Guo et al., 2023)</figcaption>
 </figure>
@@ -164,63 +164,63 @@ Thomas, S. and Walker, J. (2009). Overview of the TBCC Discipline. [online] NASA
 
 <p id="Chenetal2012">    
 Chen, M., Tang, H., Zhang, K., Hui, O. and Wang, Y. (2012). Turbine-based combined cycle propulsion system integration concept design. Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering, 227(7), pp.1068–1089. doi:10.1177/0954410012449246. 
-<br>Available: <a href="https://journals.sagepub.com/doi/10.1177/0954410012449246">Here - [Accessed 2 Dec. 2026]</a>
+<br>Available: <a href="https://journals.sagepub.com/doi/10.1177/0954410012449246" target="_blank">Here - [Accessed 2 Dec. 2026]</a>
 </p>
     
 <hr> 
 
 <p id="Guoetal2023">    
 Guo, F., Liu, M., He, G., Zhou, J., Zhu, J., & You, Y. (2023). Analysis and suppression of thrust trap for turbo-ramjet mode transition with the Integrated Optimal Control Method. Aerospace, 10(8), 667. 
-<br>Available: <a href="https://doi.org/10.3390/aerospace10080667">Here - [Accessed 2 Dec. 2027]</a>
+<br>Available: <a href="https://doi.org/10.3390/aerospace10080667" target="_blank">Here - [Accessed 2 Dec. 2027]</a>
 </p>
 
 <hr> 
 
 <p id="Heetal2023">
 He, Z., Zhang, J. and Sun, H. (2023). Optimal control of TBCC engines in mode transition. Energies, [online] 16(4), p.1791. doi:10.3390/en16041791. 
-<br>Available: <a href="https://www.mdpi.com/1996-1073/16/4/1791">Here - [Accessed 2 Dec. 2026]</a>
+<br>Available: <a href="https://www.mdpi.com/1996-1073/16/4/1791" target="_blank">Here - [Accessed 2 Dec. 2026]</a>
 </p>
 
 <hr>     
 
 <p id="Nasa2013">
 NASA, Snyder, C.A., Glenn Research Center, Cleveland, Ohio, A.M. (Jose) Espinosa and The Boeing Company, St. Louis, Missouri (2013). Lessons learned during TBCC design for the NASA-AFRL joint system study. [Technical report] Hanover, MD: NASA. 
-<br>Available: <a href="https://ntrs.nasa.gov/api/citations/20140005752/downloads/20140005752.pdf">Here - [Accessed 5 Nov. 2026].</a>
+<br>Available: <a href="https://ntrs.nasa.gov/api/citations/20140005752/downloads/20140005752.pdf" target="_blank">Here - [Accessed 5 Nov. 2026].</a>
 </p>
 
 <hr>       
 
 <p id="Zhangetal2017">
 Zhang, M.Y., Xue Wang, Z., Liu, Z.W. and Zhang, X.B. (2017). Analysis of mode transition performance for a Mach 4 over-under TBCC engine. Tuijin Jishu/Journal of Propulsion Technology, [online] 38(2), pp.315–322. doi: 10.13675/j.cnki.tjjs.2017.02.010. 
-<br>Availabe: <a href="https://oversea.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoPpvZJTt3jMHlcXo8RoInyPd4ajHid_JLqysf6qcp3iIPqj2nCsndsmKWoNLK337LkxXSNmhCJE0VPdfJGHvSsoJa9BPKx1T4izy9wmOxT3c6Rv9zsRQ9gvDs273y9kFgzJ8JuYYeFYtFNrw3sha8negWNj4hDR1bo=&uniplatform=OVERSEA&language=CHS">Here - [Accessed 2 Dec. 2026]</a>
+<br>Availabe: <a href="https://oversea.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoPpvZJTt3jMHlcXo8RoInyPd4ajHid_JLqysf6qcp3iIPqj2nCsndsmKWoNLK337LkxXSNmhCJE0VPdfJGHvSsoJa9BPKx1T4izy9wmOxT3c6Rv9zsRQ9gvDs273y9kFgzJ8JuYYeFYtFNrw3sha8negWNj4hDR1bo=&uniplatform=OVERSEA&language=CHS" target="_blank">Here - [Accessed 2 Dec. 2026]</a>
 </p>
 
 <hr> 
 
 <p id="Fostersetal2012">
 Foster, L., Saunders, J., Sanders, B. and Weir, L. (2012). Highlights from a Mach 4 experimental demonstration of inlet mode transition for turbine-based combined cycle hypersonic propulsion. [online] 
-<br>Available at: <a href ="https://ntrs.nasa.gov/api/citations/20130003353/downloads/20130003353.pdf">Here - [Accessed 5 Nov. 2026].</a>
+<br>Available at: <a href ="https://ntrs.nasa.gov/api/citations/20130003353/downloads/20130003353.pdf" target="_blank">Here - [Accessed 5 Nov. 2026].</a>
 </p>
 
 <hr>       
 
 <p id="Guoetal2020">
 Guo, F., Luo, W., Gui, F., Zhu, J., You, Y. and Xing, F. (2020). Efficiency analysis and integrated design of rocket-augmented turbine-based combined cycle engines with trajectory optimization. Energies, 13(11), p.2911. doi:10.3390/en13112911. 
-<br>Available: <a href="https://www.mdpi.com/1996-1073/13/11/2911">Here</a>
+<br>Available: <a href="https://www.mdpi.com/1996-1073/13/11/2911" target="_blank">Here</a>
 </p>
 
 <hr>
 
 <p id="Hall2011">
 Hall, N. (2021). Ramjet / scramjet thrust. [online] www.grc.nasa.gov. 
-<br>Available: <a href="https://www.grc.nasa.gov/WWW/K-12/airplane/ramth.html">Here - [Accessed 10 Nov. 2026].</a>
+<br>Available: <a href="https://www.grc.nasa.gov/WWW/K-12/airplane/ramth.html" target="_blank">Here - [Accessed 10 Nov. 2026].</a>
 </p>
 
 <hr>
 
 <p id="SKYbrary2020"> 
 SKYbrary Aviation Safety. (2020). Scramjet. [online] 
-<br>Available: <a href="https://skybrary.aero/articles/scramjet">Here - [Accessed 25 Nov. 2026].</a>
+<br>Available: <a href="https://skybrary.aero/articles/scramjet" target="_blank">Here - [Accessed 25 Nov. 2026].</a>
 </p>
 </p>
         
