@@ -23,12 +23,17 @@
  body { margin: 300px; }
 
 .figure-section {
-display: flow-root;      /* container grows to include its floated figure */
-margin-bottom: 40px;     /* the clear gap between sections */
+display: flow-root;      
+margin-bottom: 40px;     
 padding-bottom: 20px;
-border-bottom: 1px solid #ccc;   /* optional divider line */
+border-bottom: 0px solid #ccc;   
 }
-    
+
+.figure-left {
+    float: left;
+    width: 45%;              
+    margin: 0 20px 10px 0;
+}
 </style>
 
 
@@ -139,12 +144,13 @@ This is attributed to three areas:
 <div class="figure-section">
  
     <!-- Figure 2 (Guo et al. 2020) image display -->
-    <figure class="figure-left" id="figure2" style="width: 650px;">
+    <figure class="figure-left" id="figure2" style="width: 650px;" float: right">
+        <h2>Solutions under Investigation:</h2>
         <img src="figure2.jpg" alt="Figure 2 (Guo et al. 2020)">
         <figcaption>Figure 2 (a) Vehicle efficiency profiles; (b) Engine efficiency profiles; (c) Total efficiency profiles. (Guo et al., 2020)</figcaption>
     </figure>
  
-    <h2>Solutions under Investigation:</h2>
+  
  
     <h4>(1) Using a Small Rocket to propel through the 'Thrust Gap' Region</h4>
     <p>
