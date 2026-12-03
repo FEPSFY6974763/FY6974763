@@ -63,7 +63,7 @@ border-bottom: 0px solid #ccc;
 
     <hr>
 
-   </div>
+   
 
     <!-- Table of Contents -->
     <h3>Table of Contents</h3>
@@ -101,10 +101,10 @@ TBCC technology is at the forefront of propulsion technologies, combining two di
     <div id="Introduction_InText">
         <p class="ex1">
          
-Turbine-based combined cycle (TBCC) propulsion integrates a gas turbine and ramjet or scramjet (variant of an air breathing jet engine with no moving parts, using the engine's forward motion to compress the incoming air, <a href="#SKYbrary2020">SKYbrary Aviation Safety, 2020)</a> propulsion cycle into a singular system that can provide a “wide speed range, high performance, and reusability” <a href="#Guoetal2023")>(Guo et al., 2023)</a>. TBCC is identified as a “state-of-the-art of propulsion system” <a href="#Thomasetal2009">(Thomas and Walker, 2009)</a>, that should be highly valued in development programs due to offering improved specific impulse over rocket-based systems in sub-sonic take-off and return, offering more safety, capability for aircraft-like operations, quick turn arounds, extended lifetime of >1000 flight missions, and possibility of two-stage-to-orbit vehicles.<a href="#Thomasetal2009">(Thomas and Walker, 2009)</a>. <a href="#Guoetal2023")>(Guo et al., 2023)</a> adds that hypersonic and combined-cycle technologies carry national defence and economic value. Of the 6 enabling technologies identified within the NAI study <a href="#Thomasetal2009">(Thomas and Walker, 2009)</a>, the most critical is mode transition from low speed to the high-speed propulsion systems. This essay aims to explain mode transition, examine the ‘thrust trap’ problem, and evaluate the solutions proposed.
+Turbine-based combined cycle (TBCC) propulsion integrates a gas turbine and ramjet or scramjet (variant of an air breathing jet engine with no moving parts, using the engine's forward motion to compress the incoming air, <a href="#SKYbrary2020">SKYbrary Aviation Safety, 2020)</a> propulsion cycle into a singular system that can provide a “wide speed range, high performance, and reusability” <a href="#Guoetal2023">(Guo et al., 2023)</a>. TBCC is identified as a “state-of-the-art of propulsion system” <a href="#Thomasetal2009">(Thomas and Walker, 2009)</a>, that should be highly valued in development programs due to offering improved specific impulse over rocket-based systems in sub-sonic take-off and return, offering more safety, capability for aircraft-like operations, quick turn arounds, extended lifetime of >1000 flight missions, and possibility of two-stage-to-orbit vehicles.<a href="#Thomasetal2009">(Thomas and Walker, 2009)</a>. <a href="#Guoetal2023">(Guo et al., 2023)</a> adds that hypersonic and combined-cycle technologies carry national defence and economic value. Of the 6 enabling technologies identified within the NAI study <a href="#Thomasetal2009">(Thomas and Walker, 2009)</a>, the most critical is mode transition from low speed to the high-speed propulsion systems. This essay aims to explain mode transition, examine the ‘thrust trap’ problem, and evaluate the solutions proposed.
 
         </p>
-   
+    </div>
 
     <!-- Analysis and Discussion -->
     <h3 id="Analysis and Discussion">Analysis and Discussion</h3>
@@ -114,7 +114,7 @@ Turbine-based combined cycle (TBCC) propulsion integrates a gas turbine and ramj
 
 <h2>What Mode Transition Is, and How It Works:</h2> 
             <br>
-Mode transition is the handover process from each propulsion system. This involves switching the inlet and nozzle flow paths, controlling expansion/compression profiles and re-directing fuel flow to the alternate propulsion system <a href="#Guoetal2023")>(Guo et al., 2023)</a>. They model this handover process with a transition marker, dT, that moves from 0 to 1 (turbine and ramjet mode respectively). In their simulated engine, dT stays at 0 until Mach 2.5, and at Mach 2.63, dT = 1. The gas turbine is limited to Mach 2.5, so the additional thrust to reach Mach 2.63 creates a 'thrust gap', a region where neither system works effectively.
+Mode transition is the handover process from each propulsion system. This involves switching the inlet and nozzle flow paths, controlling expansion/compression profiles and re-directing fuel flow to the alternate propulsion system <a href="#Guoetal2023">(Guo et al., 2023)</a>. They model this handover process with a transition marker, dT, that moves from 0 to 1 (turbine and ramjet mode respectively). In their simulated engine, dT stays at 0 until Mach 2.5, and at Mach 2.63, dT = 1. The gas turbine is limited to Mach 2.5, so the additional thrust to reach Mach 2.63 creates a 'thrust gap', a region where neither system works effectively.
         </p>
             <!-- Figure 1 (Guo et al. 2023) image display -->
         <figure id="figure1">
@@ -129,7 +129,7 @@ Mode transition is the handover process from each propulsion system. This involv
 <p>
 <h2>The Problem: The Thrust Trap</h2> 
     <br>
-The transition point between the propulsion cycles sits at the operational limit of the turbine jet, and at the operational minimum of the ramjet. Therefore, thrust and drag become unbalanced, the aircraft continues decelerating and cannot provide the necessary start conditions for the ramjet. This is the thrust trap <a href="#Heetal2023">(He, Zhang and Sun, 2023)</a>. This is quantified by <a href="#Guoetal2023")>Guo et al., 2023.</a>. In their simulation, minimum thrust values fell to 23% of the pre-transition value. Additionally, specific impulse [ratio of change in momentum to the mass of fuel used] fell drastically during transition from ≈ 1500 to 675. 
+The transition point between the propulsion cycles sits at the operational limit of the turbine jet, and at the operational minimum of the ramjet. Therefore, thrust and drag become unbalanced, the aircraft continues decelerating and cannot provide the necessary start conditions for the ramjet. This is the thrust trap <a href="#Heetal2023">(He, Zhang and Sun, 2023)</a>. This is quantified by <a href="#Guoetal2023">Guo et al., 2023.</a>. In their simulation, minimum thrust values fell to 23% of the pre-transition value. Additionally, specific impulse [ratio of change in momentum to the mass of fuel used] fell drastically during transition from ≈ 1500 to 675. 
 <br>
 This is attributed to three areas: 
 <br>
@@ -142,10 +142,10 @@ This is attributed to three areas:
 
         
 <div class="figure-section">
- 
+  <h2>Solutions under Investigation:</h2>
     <!-- Figure 2 (Guo et al. 2020) image display -->
-    <figure class="figure-left" id="figure2" style="width: 650px;" float: right">
-        <h2>Solutions under Investigation:</h2>
+    <figure class="figure-left" id="figure2">
+       
         <img src="figure2.jpg" alt="Figure 2 (Guo et al. 2020)">
         <figcaption>Figure 2 (a) Vehicle efficiency profiles; (b) Engine efficiency profiles; (c) Total efficiency profiles. (Guo et al., 2020)</figcaption>
     </figure>
@@ -168,7 +168,7 @@ NASA modified a Williams WJ38 turbine engine to extend its maximum operating spe
 <div class="figure-section">
  
     <!-- Figure 3 (Guo et al. 2023) image display -->
-    <figure class="figure-left" id="figure3" style="width: 600px;">
+    <figure class="figure-left" id="figure3">
         <img src="figure3.jpg" alt="Figure 3 (Guo et al. 2023)">
         <figcaption>Figure 3, Mach number and height characteristics during mode transition.  (Guo et al., 2023)</figcaption>
     </figure>
@@ -191,8 +191,9 @@ NASA modified a Williams WJ38 turbine engine to extend its maximum operating spe
 <h3>Limitations and Conclusion:</h3>
 
 <p>
-This article set out to gain a better understanding of TBCC technology, and the pathways to resolving the thrust trap, in a format suitable for foundation year students. Of the solutions reviewed, the current most successful is the use of a rocket auxiliary power source during the transition period, being the only approach supported by quantifiable data from <a href="Guoetal2020">Guo et al., (2020)</a>. Climb-dive trajectories and improving the capabilities of the turbine engine relied on simulations and ground testing respectively, with the latter showing promise. Future research should therefore prioritise flight testing of improved turbine engines to help close the thrust gap.
+This article set out to gain a better understanding of TBCC technology, and the pathways to resolving the thrust trap, in a format suitable for foundation year students. Of the solutions reviewed, the current most successful is the use of a rocket auxiliary power source during the transition period, being the only approach supported by quantifiable data from <a href="#Guoetal2020">Guo et al., (2020)</a>. Climb-dive trajectories and improving the capabilities of the turbine engine relied on simulations and ground testing respectively, with the latter showing promise. Future research should therefore prioritise flight testing of improved turbine engines to help close the thrust gap.
 </p>
+    </div>
 
 
     <!-- References -->
