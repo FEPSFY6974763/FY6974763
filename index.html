@@ -67,14 +67,25 @@ body {
     top: 0;
     left: 0;
     background-color: #89CCF0;
-    overflow-w: hidden;
+    overflow-x: hidden;
     padding-top: 20px;
 }
 
+.sidenav .sidenav-title {
+    font-family: "Georgia", serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: #000000;
+    padding: 6px 8px 14px 16px;
+    border-bottom: 1px solid #000000;
+    margin-bottom: 10px;
+    cursor: default;
+}
+
 .sidenav a {
+    font-size: 18px;
     padding: 6px 8px 6px 16px;
     text-decoration: none;
-    font-size: 22px;
     color: #000000;
     display: block;
 }
@@ -91,7 +102,7 @@ body {
 
 @media screen and (max-height: 450px) {
     .sidenav {padding-top: 15px;}
-    .sidenav a {font-size: 18px;}
+    .sidenav a {font-size: 15px;}
 }
 </style>
 </head>
@@ -101,6 +112,7 @@ body {
 
 <!-- side navigation -->
 <div class="sidenav">
+    <div class="sidenav-title">Table of Contents</div>
     <a href="#Abstract">Abstract and Introduction</a>
     <a href="#Analysis and Discussion">Analysis and Discussion</a>
     <a href="#Solutions under Investigation">Solutions under Investigation</a>
@@ -108,8 +120,6 @@ body {
     <a href="#References">References</a>
 </div>
 
-
- 
 
     <!-- Image Display -->
  
