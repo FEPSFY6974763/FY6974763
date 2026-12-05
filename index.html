@@ -54,11 +54,62 @@ figcaption {
 
 </style>
 
+<style>
+body {
+    font-family: "Georgia", sans-serif;
+}
 
+.sidenav {
+    height: 100%;
+    width: 160px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #89CCF0;
+    overflow-w: hidden;
+    padding-top: 20px;
+}
+
+.sidenav a {
+    padding: 6px 8px 6px 16px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #000000;
+    display: block;
+}
+
+.sidenav a:hover {
+    color: #808080;
+}
+
+.main {
+    margin-left: 160px;
+    font-size: 24px;
+    padding: 0px 10px;
+}
+
+@media screen and (max-height: 450px) {
+    .sidenav {padding-top: 15px;}
+    .sidenav a {font-size: 18px;}
+}
+</style>
 </head>
 
+    
 <body>
 
+<!-- side navigation -->
+<div class="sidenav">
+    <a href="#Abstract">Abstract and Introduction</a>
+    <a href="#Analysis and Discussion">Analysis and Discussion</a>
+    <a href="#Solutions under Investigation">Solutions under Investigation</a>
+    <a href="#Limitations and Conclusions">Limitations and Conclusions</a>
+    <a href="#References">References</a>
+</div>
+
+
+ 
 
     <!-- Image Display -->
  
@@ -77,28 +128,6 @@ figcaption {
 
     <hr>
 
-   
-
-    <!-- Table of Contents -->
-    <h3 style="font-family: Georgia;"><b>Table of Contents</b></h3>
-
-    <table>
-        <tr>
-            <th>Contents</th>
-        </tr>
-        <tr>
-            <td><a href="#Abstract">Abstract</a></td>
-        </tr>
-        <tr>
-            <td><a href="#Introduction">Introduction</a></td>
-        </tr>
-        <tr>
-            <td><a href="#Analysis and Discussion">Analysis and Discussion</a></td>
-        </tr>
-        <tr>
-            <td><a href="#References">References</a></td>
-        </tr>
-    </table>
     <!-- Abstract -->
     <h3 style="font-family: Georgia;" id="Abstract"><b>Abstract:</b></h3>
 
@@ -156,7 +185,7 @@ This is attributed to three areas:
 
         
 <div class="figure-section">
-  <h2 style="font-family: Georgia;"><b>Solutions under Investigation:</b></h2>
+  <h2 style="font-family: Georgia;" id="Solutions under Investigation"><b>Solutions under Investigation:</b></h2>
     <!-- Figure 2 (Guo et al. 2020) image display -->
     <figure class="figure-left" id="figure2">
        
@@ -207,7 +236,7 @@ NASA modified a Williams WJ38 turbine engine to extend its maximum operating spe
     </figure>
 
 </div>
-<h2 style="font-family: Georgia;"><b>Limitations and Conclusion:</b></h2>
+<h2 style="font-family: Georgia;" id="Limitations and Conclusions"><b>Limitations and Conclusion:</b></h2>
 
 <p>
 This article set out to gain a better understanding of TBCC technology, and the pathways to resolving the thrust trap, in a format suitable for foundation year students. Of the solutions reviewed, the current most successful is the use of a rocket auxiliary power source during the transition period, being the only approach supported by quantifiable data from <a href="#Guoetal2020">Guo et al., (2020)</a>. Climb-dive trajectories and improving the capabilities of the turbine engine relied on simulations and ground testing respectively, with the latter showing promise. Future research should therefore prioritise flight testing of improved turbine engines to help close the thrust gap.
