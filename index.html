@@ -394,7 +394,7 @@ SKYbrary Aviation Safety. (2020). Scramjet. [online]
         alert("Last modified time has been successfully verified from GitHub API.");
     }
     // Initial load to display the time on page load
-    window.onload = getLastUpdatedTime;
+    window.addEventListener("load", getLastUpdatedTime);
 </script>
 
 
@@ -408,7 +408,9 @@ SKYbrary Aviation Safety. (2020). Scramjet. [online]
   // Function to calculate and display word count for a specified section
   function displayWordCount(sectionId, outputId) {
     // Get the text content from the specified section
-    const text = document.getElementById(sectionId).textContent;
+    const clone = document.getElementById(sectionId).cloneNode(true);
+    clone.querySelectorAll("figcaption").forEach(el => el.remove()); 
+    const text = clone.textContent;
     // Split text into words based on spaces and filter out any empty strings
     const wordArray = text.trim().split(/\s+/);
     // Count the words
@@ -427,7 +429,7 @@ SKYbrary Aviation Safety. (2020). Scramjet. [online]
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
   // Run the function for specific sections and display total count when the page loads
-  window.onload = displayTotalWordCount;
+  window.addEventListener("load", displayTotalWordCount);
 </script>
 
         
